@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "Lifesteal-jUU7.aternos.me:33400",
+    "port": 33400,
     "version": "",
     "try-creative": false
   },
